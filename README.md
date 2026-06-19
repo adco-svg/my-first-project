@@ -1,7 +1,21 @@
-# my-first-projectecho "# my-first-project" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/adco-svg/my-first-project.git
-git push -u origin main
+Welcome to my first GitHub repository! 🎉
+
+## About
+This is a practice repository where I'm learning how to use GitHub.
+
+## What I'm Learning
+- Creating repositories
+- Making commits
+- Working with branches
+- Opening pull requests
+
+## How to Use
+Clone this repository and explore the files.
+
+```bash
+git clone https://github.com/your-username/my-first-project.git
+```
+
+## Author
+Your Name — [@your-username](https://github.com/your-username)
+
