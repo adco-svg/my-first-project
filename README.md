@@ -13,9 +13,9 @@ This is a practice repository where I'm learning how to use GitHub.
 Clone this repository and explore the files.
 
 ```bash
-git clone https://github.com/your-username/my-first-project.git
+git clone https://github.com/adco-svg/my-first-project.git
 ```
 
 ## Author
-Your Name — [@your-username](https://github.com/your-username)
+Your Name — [@adco-svg](https://github.com/your-username)
 
